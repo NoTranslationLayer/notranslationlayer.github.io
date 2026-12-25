@@ -14,7 +14,7 @@ Reflect allows you to track anything, gain insights from your data, and run expe
 
 Whether it's your mood, symptoms, activities, events, performance, supplements, habits, or weight, Reflect offers you a high level of control to record anything you wish. 
 
-[<img src="/assets/reflect/download-on-app-store.svg" alt="Download Reflect on App Store" style="width: 160px; height: 54px; margin: 0 auto; display: block; padding: 10px">](https://apps.apple.com/app/apple-store/id6463800032?pt=126584930&ct=Debut&mt=8)
+[<img src="/assets/reflect/download-on-app-store.svg" alt="Download Reflect on App Store" style="width: 160px; height: 54px; margin: 0 auto; display: block; padding: 10px">](https://apps.apple.com/app/apple-store/id6463800032?pt=126584930&ct=NTL&mt=8)
 
 <center>
 <img src="/assets/reflect/homepage-full.png" style="width: 45%; height: 45%; display: inline; padding: 10px; padding-bottom: 30px">
